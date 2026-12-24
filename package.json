@@ -1,0 +1,19 @@
+{
+  "name": "pm-workflow",
+  "version": "1.0.0",
+  "description": "产品经理全链路工作流工具包：阶段手册 + 模板 + 零依赖 CLI（评分 / AI 评测 / 成本 / A/B 实验 / 漏斗留存 / RICE / 结构校验 / 周报）",
+  "type": "module",
+  "bin": {
+    "pm": "./scripts/pm.mjs"
+  },
+  "scripts": {
+    "demo": "node scripts/pm.mjs demo",
+    "test": "node --test scripts/tests/",
+    "lint": "node scripts/pm.mjs lint"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT",
+  "private": false
+}
