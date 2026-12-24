@@ -1,5 +1,1 @@
-node_modules/
-.DS_Store
-*.tmp
-pm/_reports/
-pm/*/data/asset-score-result.json
+# test
