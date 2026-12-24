@@ -1,0 +1,43 @@
+{
+  "project": "reading-streak",
+  "updatedAt": "2026-06-15",
+  "items": [
+    {
+      "id": "REQ-001",
+      "title": "每日打卡与连续天数",
+      "source": "用户反馈",
+      "persona": "想养成每日阅读习惯的用户",
+      "problem": "看不到连续进度，第 2 天就不来了",
+      "evidence": [
+        { "summary": "D7 打卡留存 18%，低于目标 25%", "source": "埋点看板 2026-06-05" },
+        { "summary": "5 位用户提到希望看到连续天数", "source": "访谈 2026-06-08" }
+      ],
+      "value": { "user": 5, "business": 4, "cost": 3, "confidence": 4 },
+      "priority": "P0",
+      "status": "PRD中",
+      "owner": "@pm",
+      "prd": "pm/reading-streak/prd/v0.1-checkin.md",
+      "rice": { "reach": 12000, "impact": "high", "confidence": 0.8, "effort": 4 },
+      "createdAt": "2026-06-08",
+      "updatedAt": "2026-06-15"
+    },
+    {
+      "id": "REQ-002",
+      "title": "断签提醒",
+      "source": "内部",
+      "persona": "连续打卡中的用户",
+      "problem": "忘记当天打卡导致断签",
+      "evidence": [
+        { "summary": "断签集中在第 3 天，推测与遗忘有关（待验证）", "source": "内部讨论" }
+      ],
+      "value": { "user": 4, "business": 3, "cost": 2, "confidence": 2 },
+      "priority": "P2",
+      "status": "待评估",
+      "owner": "@pm",
+      "prd": "",
+      "rice": { "reach": 6000, "impact": "medium", "confidence": 0.5, "effort": 2 },
+      "createdAt": "2026-06-10",
+      "updatedAt": "2026-06-15"
+    }
+  ]
+}
