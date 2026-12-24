@@ -1,0 +1,27 @@
+{
+  "note": "示例数据（虚构）——展示 asset-score.mjs 的输出结构",
+  "generatedAt": "2026-06-15",
+  "apps": [
+    {
+      "id": "demo-app-a",
+      "name": "示例 · 优质应用",
+      "category": "效率",
+      "components": { "Q": 92, "R": 81.2, "F": 60, "T": 95.5 },
+      "S": 88.47,
+      "S1": 88.5,
+      "status": "推荐",
+      "statusNote": "带「推荐」标记，排序靠前"
+    },
+    {
+      "id": "demo-app-b",
+      "name": "示例 · 新上线",
+      "category": "效率",
+      "isNew": true,
+      "components": { "Q": 70, "R": 70, "F": 0, "T": 100 },
+      "S": 67.5,
+      "S1": 67.5,
+      "status": "新上线",
+      "statusNote": "首版、无有效评分与分享记录"
+    }
+  ]
+}
